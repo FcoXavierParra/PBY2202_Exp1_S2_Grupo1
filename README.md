@@ -56,6 +56,10 @@ Authorization: Bearer <token>
 - `controller/AuthController` — registro y login.
 - `config/DataInitializer` — roles y usuarios de prueba.
 
+## Pruebas con Postman
+La carpeta [`postman/`](postman/) incluye la colección `MiniMarket_JWT.postman_collection.json`.
+Impórtala en Postman, ejecuta primero los **Login** (guardan el token en variables de colección) y luego el resto de peticiones. Incluye casos positivos y negativos con tests automáticos (Runner).
+
 ## Configuración JWT
 En `application.properties`:
 ```
